@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Machine Learning",
+    "author": "Ananya Sharma",
+    "date": "2026-04-10",
+    "domain": "Data Science",
+    "tags": ["ML", "Python", "Beginner"],
+    "summary": "A beginner-friendly introduction to machine learning concepts, covering supervised learning, key algorithms, and how to set up your first model using scikit-learn.",
+    "content": "Machine learning (ML) is one of the most exciting fields in technology today. At its core, ML is about teaching computers to learn from data rather than being explicitly programmed.\n\nWhat is supervised learning?\nSupervised learning is the most common type of ML. You give the algorithm labeled examples — inputs paired with correct outputs — and it learns to map inputs to outputs. Think of it like studying with an answer key.\n\nSetting up your environment\nStart with Python and install scikit-learn: pip install scikit-learn. Then load a dataset, split it into train/test, fit a model, and evaluate accuracy. That's the core loop you'll repeat for every project.\n\nKey algorithms to know\nLinear Regression predicts continuous values. Logistic Regression classifies into categories. Decision Trees split data by feature thresholds. Random Forests combine many trees for better accuracy. Each has trade-offs between interpretability and performance.\n\nWith consistent practice and good datasets, you'll be building real models within weeks. The most important thing is to start with clean data — garbage in, garbage out is the first rule of ML."
+  },
+  {
+    "id": 2,
+    "title": "React Hooks: useState and useEffect Explained",
+    "author": "Rohan Mehta",
+    "date": "2026-03-22",
+    "domain": "Technology",
+    "tags": ["React", "JavaScript", "Frontend"],
+    "summary": "Understand the two most important React hooks — useState for managing component state, and useEffect for handling side effects like API calls and subscriptions.",
+    "content": "React hooks changed how we write components. Before hooks, you needed class components for state and lifecycle methods. Now, functional components do everything.\n\nuseState\nuseState lets you add state to a functional component. Call it with an initial value and it returns a pair: the current state and a function to update it. Every time you call the updater, React re-renders the component.\n\nExample: const [count, setCount] = useState(0) gives you a count variable and setCount to update it. Simple, powerful, and composable.\n\nuseEffect\nuseEffect runs code after the component renders. Pass it a function and an optional dependency array. If the array is empty, it runs once on mount — perfect for fetching data. If the array has values, it runs whenever those values change.\n\nCommon patterns\nFetch data on mount with an empty dependency array. Subscribe to events and return a cleanup function. Sync state with localStorage. Debounce search inputs.\n\nMastering these two hooks covers 80% of real-world React use cases. The remaining 20% — useContext, useReducer, useRef — build on the same mental model."
+  },
+  {
+    "id": 3,
+    "title": "How NBA Teams Use Analytics to Win",
+    "author": "Siddharth Nair",
+    "date": "2026-02-15",
+    "domain": "Sports",
+    "tags": ["Analytics", "NBA", "Strategy"],
+    "summary": "Explore how modern NBA franchises use player tracking, shot charts, and advanced metrics like PER and VORP to make smarter decisions on and off the court.",
+    "content": "The NBA has undergone a data revolution. Every arena now has cameras tracking players 25 times per second, generating terabytes of data per game.\n\nKey metrics\nPER (Player Efficiency Rating) distills a player's per-minute performance into a single number. VORP (Value Over Replacement Player) estimates how much a player contributes compared to a replacement-level player. True Shooting % accounts for the value of three-pointers and free throws.\n\nShot selection\nAnalytics showed that mid-range jumpers are the least efficient shots — teams now optimize for layups, dunks, and three-pointers. This shift explains the rise of the modern point guard who doubles as a three-point threat.\n\nLineup optimization\nWith five players on the court at once, there are thousands of possible lineup combinations. Teams use on/off data and plus-minus metrics to identify which five-man units generate the best net rating — points scored minus points allowed per 100 possessions.\n\nTeams that blend analytics with scouting judgment consistently outperform those that rely on gut instinct alone. The best front offices treat data as one input among many, not a replacement for basketball IQ."
+  },
+  {
+    "id": 4,
+    "title": "Understanding Compound Interest",
+    "author": "Priya Kapoor",
+    "date": "2026-01-30",
+    "domain": "Finance",
+    "tags": ["Investing", "Basics", "Personal Finance"],
+    "summary": "Learn why Einstein allegedly called compound interest the eighth wonder of the world, and how starting early can turn small investments into significant wealth.",
+    "content": "Compound interest is interest earned on both your principal and the interest you've already earned. Over time, this creates exponential growth — the longer you wait, the faster your money grows.\n\nThe formula\nA = P(1 + r/n)^(nt). Here P is your principal, r is the annual rate, n is how many times interest compounds per year, and t is time in years. Even small differences in rate or time dramatically change the outcome.\n\nStarting early matters\nSomeone who invests 5,000/month from age 22 to 32 and then stops will retire with more than someone who starts at 32 and invests for 30 years — assuming the same 10% annual return. Time in the market beats timing the market.\n\nPractical steps\nOpen an index fund account and set up automatic monthly contributions. Even 500 rupees a month at 12% annual return becomes over 1.7 lakh in 10 years. The best investment strategy is the one you actually stick to.\n\nThe key insight is that you're not just earning returns on your original investment — you're earning returns on your returns. That feedback loop is what makes compound interest so powerful over long time horizons."
+  },
+  {
+    "id": 5,
+    "title": "Neural Networks from Scratch",
+    "author": "Ananya Sharma",
+    "date": "2026-05-01",
+    "domain": "Data Science",
+    "tags": ["Deep Learning", "Python", "Neural Networks"],
+    "summary": "Build a simple neural network using only NumPy — no frameworks. Understand forward propagation, backpropagation, and gradient descent by implementing them yourself.",
+    "content": "The best way to truly understand neural networks is to build one from scratch, using nothing but NumPy. Once you've done this, TensorFlow and PyTorch will make a lot more sense.\n\nForward propagation\nEach layer multiplies its inputs by a weight matrix, adds a bias, then applies an activation function. The output of one layer is the input of the next. At the final layer, you compute your prediction.\n\nActivation functions\nReLU (max(0, x)) is used in hidden layers for its simplicity and gradient properties. Sigmoid squashes values to (0,1) and works well for binary classification outputs. Softmax converts a vector to probabilities that sum to 1 for multi-class problems.\n\nBackpropagation\nBackprop computes the gradient of the loss with respect to every weight in the network, using the chain rule. You then update each weight in the direction that reduces the loss — this is gradient descent.\n\nImplementing this manually takes around 50 lines of NumPy. After doing it once, you'll never look at a neural network the same way again. The math becomes intuitive rather than magical."
+  },
+  {
+    "id": 6,
+    "title": "CSS Grid vs Flexbox: When to Use Which",
+    "author": "Rohan Mehta",
+    "date": "2026-04-25",
+    "domain": "Technology",
+    "tags": ["CSS", "Frontend", "Web Design"],
+    "summary": "A practical breakdown of CSS Grid and Flexbox — their differences, strengths, and the right situations to use each one for clean, responsive layouts.",
+    "content": "Both Grid and Flexbox are layout tools, but they solve different problems. Flexbox is one-dimensional — it arranges items in a row or column. Grid is two-dimensional — it controls rows and columns simultaneously.\n\nUse Flexbox when...\nYou have a single row or column of items and want them to distribute space smartly. Navigation bars, button groups, and centering a single element are classic Flexbox use cases. The key property is justify-content for main axis and align-items for cross axis.\n\nUse Grid when...\nYou're laying out a full page or a component that spans both rows and columns — card grids, dashboards, and magazine-style layouts. Grid lets you place items precisely in a two-dimensional space using grid-template-columns and grid-template-rows.\n\nResponsive patterns\nauto-fill with minmax() creates responsive grids without media queries. Flexbox with flex-wrap handles dynamic content that needs to reflow. Together they cover almost every layout need.\n\nIn practice, many layouts use both: Grid for the overall page structure, Flexbox for components within each grid cell. Understanding both deeply is one of the most valuable frontend skills you can develop."
+  },
+  {
+    "id": 7,
+    "title": "The Psychology of Money",
+    "author": "Priya Kapoor",
+    "date": "2026-05-10",
+    "domain": "Finance",
+    "tags": ["Psychology", "Investing", "Mindset"],
+    "summary": "Why smart people make terrible financial decisions — and what behavioral economics teaches us about building wealth through better habits, not better spreadsheets.",
+    "content": "Doing well with money has little to do with how smart you are and a lot to do with how you behave. Behavior is hard to teach, even to very intelligent people.\n\nThe role of luck\nWe underestimate the role of luck and risk in financial outcomes. Someone born in 1950 experienced very different markets than someone born in 1970. Same decisions, wildly different results. This humility should inform how we judge others' financial situations.\n\nEnough is never enough\nThe hardest financial skill is getting the goalpost to stop moving. Modern capitalism is good at generating wealth and terrible at generating enough. The only way to win is to decide what enough means to you before you get there.\n\nTail events dominate\nA small number of events account for the majority of outcomes. Most stocks fail. Most startups fail. Most careers plateau. But a few investments, a few decisions, a few years — those account for almost everything. The key is staying in the game long enough to be there when the tails happen.\n\nFinancial success is not a hard science. It's a soft skill where how you behave is more important than what you know."
+  },
+  {
+    "id": 8,
+    "title": "Git & GitHub: A Practical Guide",
+    "author": "Siddharth Nair",
+    "date": "2026-05-18",
+    "domain": "Technology",
+    "tags": ["Git", "GitHub", "DevOps"],
+    "summary": "Master the essential Git commands and GitHub workflows every developer needs — from commits and branches to pull requests and resolving merge conflicts.",
+    "content": "Git is a version control system — it tracks changes to your code over time. GitHub is a platform to host Git repositories and collaborate with others. Every developer needs both.\n\nCore commands\ngit init creates a new repository. git add . stages all changes. git commit -m 'message' saves a snapshot. git push uploads your commits to GitHub. git pull downloads the latest changes. These five commands cover 90% of daily use.\n\nBranching\nBranches let you work on features without touching the main codebase. git checkout -b feature-name creates and switches to a new branch. When the feature is done, you merge it back. This is how teams work in parallel without stepping on each other.\n\nPull Requests\nA pull request (PR) is a request to merge your branch into main. It's where code review happens — teammates comment on your changes before they go live. Good PRs are small, focused, and come with a clear description.\n\nResolving merge conflicts\nConflicts happen when two people change the same line. Git marks the conflicting sections with <<<< and >>>> markers. You manually choose which version to keep, then commit the resolution. It's intimidating the first time but becomes routine quickly."
+  }
+]
